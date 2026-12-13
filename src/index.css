@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
+:root { --background:#f7faf7; --foreground:#0f1f16; --card:#ffffffcc; --muted:#55685c; --border:#0f1f1618; --primary:#22a84a; --primary-foreground:#fff; }
+.dark { --background:#07110c; --foreground:#eaf5ee; --card:#10201799; --muted:#9bb3a4; --border:#ffffff1c; --primary:#3ddc6f; --primary-foreground:#04210e; }
+@theme inline {
+  --color-background:var(--background); --color-foreground:var(--foreground); --color-card:var(--card);
+  --color-muted:var(--muted); --color-border:var(--border); --color-primary:var(--primary); --color-primary-foreground:var(--primary-foreground);
+}
+html { scroll-behavior:smooth; }
+body { background:var(--background); color:var(--foreground); font-family:system-ui,sans-serif; transition:background .3s,color .3s; }
